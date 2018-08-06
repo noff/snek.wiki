@@ -1,7 +1,3 @@
-This is user story how to test rules pattern.
-
-# RE. Rules Editor
-
 Available scenarios: 
 1. RT-1. A user opens testing for a pattern.
 
