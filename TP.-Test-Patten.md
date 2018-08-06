@@ -20,4 +20,4 @@ Available scenarios:
 
 1. User clicks on "X" button.
 2. Dialog closes.
-3. User sees 
+3. User sees [RE. Rules Editor](https://github.com/noff/snek/wiki/RE.-Rules-Editor)
